@@ -1,0 +1,68 @@
+{
+  "loginWithEmail": {
+    "success": true,
+    "access_token": "mock-jwt-token-email-12345",
+    "refresh_token": "mock-refresh-token-67890",
+    "user": {
+      "user_id": "buyer-001",
+      "email": "buyer@housely.com",
+      "phone": "9876543210",
+      "country_code": "+91",
+      "first_name": "Rajesh",
+      "last_name": "Kumar",
+      "user_type": "buyer",
+      "profile_image": "https://i.pravatar.cc/150?u=buyer",
+      "phone_verified": true,
+      "email_verified": true,
+      "created_at": "2024-01-15T10:30:00Z"
+    }
+  },
+  "loginWithPhone": {
+    "success": true,
+    "token": "mock-jwt-token-phone-54321",
+    "refreshToken": "mock-refresh-token-09876",
+    "user_data": {
+      "id": "buyer-001",
+      "email_address": "buyer@housely.com",
+      "phone_number": "9876543210",
+      "country_code": "+91",
+      "firstName": "Rajesh",
+      "lastName": "Kumar",
+      "role": "buyer",
+      "avatar": "https://i.pravatar.cc/150?u=buyer",
+      "phone_verified": true,
+      "email_verified": true,
+      "createdAt": "2024-01-15T10:30:00Z"
+    }
+  },
+  "signup": {
+    "success": true,
+    "message": "Account created successfully",
+    "user_id": "new-user-001",
+    "requires_verification": false
+  },
+  "sendOtp": {
+    "success": true,
+    "otp_sent": true,
+    "message": "OTP sent to your phone",
+    "expires_in": 300
+  },
+  "verifyOtp": {
+    "success": true,
+    "message": "Phone verified successfully"
+  },
+  "errors": {
+    "invalidCredentials": {
+      "success": false,
+      "error": "Invalid email or password"
+    },
+    "invalidOtp": {
+      "success": false,
+      "error": "Invalid or expired OTP"
+    },
+    "userExists": {
+      "success": false,
+      "error": "User already exists with this email"
+    }
+  }
+}
